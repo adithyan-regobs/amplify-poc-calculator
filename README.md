@@ -11,3 +11,4 @@ npm run build    # outputs to dist/
 
 ## Deployment
 This repo is connected to AWS Amplify via Terraform in `../infra/`. Pushing to `main` triggers an auto-build using `amplify.yml`.
+
