@@ -4,6 +4,7 @@ frontend:
     preBuild:
       commands:
         - npm ci
+        - echo "VITE_ENVIRONMENT=$VITE_ENVIRONMENT" > .env.production
     build:
       commands:
         - npm run build
